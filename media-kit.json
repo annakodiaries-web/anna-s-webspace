@@ -45,7 +45,7 @@
   "rates_usd": [
     {
       "name": "Single UGC video",
-      "price": 120,
+      "price": 200,
       "unit": "per video",
       "includes": [
         "15 to 60 seconds",
@@ -56,7 +56,7 @@
     },
     {
       "name": "3-video bundle",
-      "price": 300,
+      "price": 500,
       "unit": "bundle",
       "includes": [
         "3 videos, different hooks or angles",
@@ -66,7 +66,7 @@
     },
     {
       "name": "Posted on my TikTok",
-      "price": 150,
+      "price": 200,
       "unit": "per post",
       "includes": [
         "Posted to @dear_annako",
@@ -122,7 +122,13 @@
     "TOSOWOONG",
     "AMZGIRL",
     "MEDIHEAL x BAZZAAL",
-    "P.CALM"
+    "P.CALM",
+    "hetras",
+    "Wonder Bath",
+    "SKIN1004",
+    "Arencia",
+    "bibigo",
+    "Torriden"
   ],
   "videos": [
     {
@@ -130,6 +136,90 @@
       "category": "Beauty",
       "brand": "CLIO",
       "url": "https://www.tiktok.com/@dear_annako/video/7704431318171487502"
+    },
+    {
+      "title": "Final touch after makeup: hetras Bombshell body mist",
+      "category": "Beauty",
+      "brand": "hetras",
+      "url": "https://www.tiktok.com/@dear_annako/video/7715876136298892557"
+    },
+    {
+      "title": "Finals week under-eye patches with Wonder Bath",
+      "category": "Beauty",
+      "brand": "Wonder Bath",
+      "url": "https://www.tiktok.com/@dear_annako/video/7715147230751100174"
+    },
+    {
+      "title": "Why I use 2 serums on 1 face: KSECRET SEOUL 1988",
+      "category": "Beauty",
+      "brand": "KSECRET",
+      "url": "https://www.tiktok.com/@dear_annako/video/7714170443069951245"
+    },
+    {
+      "title": "1 collagen ball, 2 mixes: KSECRET SEOUL 1988",
+      "category": "Beauty",
+      "brand": "KSECRET",
+      "url": "https://www.tiktok.com/@dear_annako/video/7714170017129991438"
+    },
+    {
+      "title": "Barrier care with SKIN1004 Centella PDRN 1.5 Cream",
+      "category": "Beauty",
+      "brand": "SKIN1004",
+      "url": "https://www.tiktok.com/@dear_annako/video/7714141044610305294"
+    },
+    {
+      "title": "Arencia NAD+ Booster Shot on fine lines",
+      "category": "Beauty",
+      "brand": "Arencia",
+      "url": "https://www.tiktok.com/@dear_annako/video/7713722274183957791"
+    },
+    {
+      "title": "Spot-soothing step for breakouts with Arencia Eraser Shot",
+      "category": "Beauty",
+      "brand": "Arencia",
+      "url": "https://www.tiktok.com/@dear_annako/video/7713721502805413151"
+    },
+    {
+      "title": "Wait, that's eyeliner? CLIO Crystal Glam Tint",
+      "category": "Beauty",
+      "brand": "CLIO",
+      "url": "https://www.tiktok.com/@dear_annako/video/7713334123753917727"
+    },
+    {
+      "title": "Chestnut burgundy Thanksgiving glam with CLIO",
+      "category": "Beauty",
+      "brand": "CLIO",
+      "url": "https://www.tiktok.com/@dear_annako/video/7712904783018986766"
+    },
+    {
+      "title": "Dewy winter blush with CLIO Lip & Cheek Tap",
+      "category": "Beauty",
+      "brand": "CLIO",
+      "url": "https://www.tiktok.com/@dear_annako/video/7712280612312272142"
+    },
+    {
+      "title": "Easy K-aegyosal look with CLIO Muse Master Palette",
+      "category": "Beauty",
+      "brand": "CLIO",
+      "url": "https://www.tiktok.com/@dear_annako/video/7711824214092696862"
+    },
+    {
+      "title": "No-money Black Friday ep. 2: what to get with $70",
+      "category": "Beauty",
+      "brand": "Baerry",
+      "url": "https://www.tiktok.com/@dear_annako/video/7711176780429724958"
+    },
+    {
+      "title": "Study break crunch with bibigo seaweed snacks",
+      "category": "Beauty",
+      "brand": "bibigo",
+      "url": "https://www.tiktok.com/@dear_annako/video/7710876290085162253"
+    },
+    {
+      "title": "Torriden DIVE IN serum + soothing cream duo",
+      "category": "Beauty",
+      "brand": "Torriden",
+      "url": "https://www.tiktok.com/@dear_annako/video/7710853014990359839"
     },
     {
       "title": "No-money Black Friday ep. 1: watch before you buy K-beauty",

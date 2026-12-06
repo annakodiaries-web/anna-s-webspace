@@ -17,9 +17,9 @@ Page: https://dearannako.com/
 - YouTube @annako.archive: https://www.youtube.com/@annako.archive
 
 ## Rates (USD)
-- Single UGC video: $120 per video. 15 to 60 seconds; Concept + script; Raw footage included; 1 round of edits
-- 3-video bundle: $300 bundle. 3 videos, different hooks or angles; Raw footage included; 2 rounds of edits
-- Posted on my TikTok: $150 per post. Posted to @dear_annako; Product linked; Raw footage included
+- Single UGC video: $200 per video. 15 to 60 seconds; Concept + script; Raw footage included; 1 round of edits
+- 3-video bundle: $500 bundle. 3 videos, different hooks or angles; Raw footage included; 2 rounds of edits
+- Posted on my TikTok: $200 per post. Posted to @dear_annako; Product linked; Raw footage included
 - Gifted PR or custom: Let's talk. Product-for-content collabs; Bundles and long-term deals; Tell me what you need
 - Add-on, Paid ad usage, 30 days: +$50
 - Add-on, Extra hook: +$25
@@ -28,10 +28,24 @@ Page: https://dearannako.com/
 Rates are a starting point. Bundles and gifted collabs are always open to chat.
 
 ## Brands worked with
-Derma Factory, Beauty of Joseon, ISNTREE, JOOCYEE, CaraSeoul, ILSO, AXIS-Y, Dr.Althea, Heveblue, CLIO, APLB, Seapuri, Baerry, KUMIHO, SOONDING x YesStyle, KSECRET, Goodal, MDP+, TOSOWOONG, AMZGIRL, MEDIHEAL x BAZZAAL, P.CALM
+Derma Factory, Beauty of Joseon, ISNTREE, JOOCYEE, CaraSeoul, ILSO, AXIS-Y, Dr.Althea, Heveblue, CLIO, APLB, Seapuri, Baerry, KUMIHO, SOONDING x YesStyle, KSECRET, Goodal, MDP+, TOSOWOONG, AMZGIRL, MEDIHEAL x BAZZAAL, P.CALM, hetras, Wonder Bath, SKIN1004, Arencia, bibigo, Torriden
 
 ## Videos
 - [Glow cushion for dry winter skin with CLIO Mesh Cushion](https://www.tiktok.com/@dear_annako/video/7704431318171487502) (CLIO)
+- [Final touch after makeup: hetras Bombshell body mist](https://www.tiktok.com/@dear_annako/video/7715876136298892557) (hetras)
+- [Finals week under-eye patches with Wonder Bath](https://www.tiktok.com/@dear_annako/video/7715147230751100174) (Wonder Bath)
+- [Why I use 2 serums on 1 face: KSECRET SEOUL 1988](https://www.tiktok.com/@dear_annako/video/7714170443069951245) (KSECRET)
+- [1 collagen ball, 2 mixes: KSECRET SEOUL 1988](https://www.tiktok.com/@dear_annako/video/7714170017129991438) (KSECRET)
+- [Barrier care with SKIN1004 Centella PDRN 1.5 Cream](https://www.tiktok.com/@dear_annako/video/7714141044610305294) (SKIN1004)
+- [Arencia NAD+ Booster Shot on fine lines](https://www.tiktok.com/@dear_annako/video/7713722274183957791) (Arencia)
+- [Spot-soothing step for breakouts with Arencia Eraser Shot](https://www.tiktok.com/@dear_annako/video/7713721502805413151) (Arencia)
+- [Wait, that's eyeliner? CLIO Crystal Glam Tint](https://www.tiktok.com/@dear_annako/video/7713334123753917727) (CLIO)
+- [Chestnut burgundy Thanksgiving glam with CLIO](https://www.tiktok.com/@dear_annako/video/7712904783018986766) (CLIO)
+- [Dewy winter blush with CLIO Lip & Cheek Tap](https://www.tiktok.com/@dear_annako/video/7712280612312272142) (CLIO)
+- [Easy K-aegyosal look with CLIO Muse Master Palette](https://www.tiktok.com/@dear_annako/video/7711824214092696862) (CLIO)
+- [No-money Black Friday ep. 2: what to get with $70](https://www.tiktok.com/@dear_annako/video/7711176780429724958) (Baerry)
+- [Study break crunch with bibigo seaweed snacks](https://www.tiktok.com/@dear_annako/video/7710876290085162253) (bibigo)
+- [Torriden DIVE IN serum + soothing cream duo](https://www.tiktok.com/@dear_annako/video/7710853014990359839) (Torriden)
 - [No-money Black Friday ep. 1: watch before you buy K-beauty](https://www.tiktok.com/@dear_annako/video/7708536340408814878) (Baerry)
 - [My first pop-up event: KUMIHO K-beauty festival](https://www.tiktok.com/@dear_annako/video/7708256285971451149) (KUMIHO)
 - [Silent haul from the KUMIHO K-beauty festival](https://www.tiktok.com/@dear_annako/video/7708220749164678413) (KUMIHO)
