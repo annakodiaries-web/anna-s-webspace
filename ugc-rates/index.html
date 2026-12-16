@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UGC Rate Calculator (free) + My Real Beauty UGC Rates | @dear_annako</title>
+<meta name="description" content="Free UGC rate calculator for creators: price per video, bundles, paid ad usage, extra hooks, rush and posting on your own account. Plus the real rate card of a beauty UGC creator.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://dearannako.com/ugc-rates/">
+<meta name="author" content="Annako (@dear_annako)">
+<meta name="theme-color" content="#f5f0e6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff6f9f'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='800' text-anchor='middle' fill='%232a1622'%3Ea%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Annako">
+<meta property="og:title" content="Free UGC rate calculator + a real beauty UGC rate card">
+<meta property="og:description" content="Work out what to charge for UGC: per video, bundles, ad usage, hooks, rush. Free, no sign-up.">
+<meta property="og:url" content="https://dearannako.com/ugc-rates/">
+<meta property="og:image" content="https://dearannako.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&family=DM+Sans:wght@400;500;700&family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://dearannako.com/ugc-rates/#calculator",
+      "name": "UGC Rate Calculator",
+      "url": "https://dearannako.com/ugc-rates/",
+      "description": "Free calculator for UGC creators to price a brand deal: price per video, number of videos, bundle discount, paid ad usage, extra hooks, rush delivery and posting on the creator's own account.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any (web browser)",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "isAccessibleForFree": true,
+      "inLanguage": "en",
+      "author": {"@id": "https://dearannako.com/#annako"}
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://dearannako.com/ugc-rates/#page",
+      "url": "https://dearannako.com/ugc-rates/",
+      "name": "UGC Rate Calculator + My Real Beauty UGC Rates",
+      "isPartOf": {"@id": "https://dearannako.com/#site"},
+      "about": {"@id": "https://dearannako.com/ugc-rates/#calculator"},
+      "author": {"@id": "https://dearannako.com/#annako"},
+      "dateModified": "2026-11-18",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://dearannako.com/#annako",
+      "name": "Annako",
+      "url": "https://dearannako.com/",
+      "sameAs": ["https://www.tiktok.com/@dear_annako", "https://www.instagram.com/annako.10/", "https://www.youtube.com/@annako.archive"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Annako", "item": "https://dearannako.com/"},
+        {"@type": "ListItem", "position": 2, "name": "UGC rate calculator", "item": "https://dearannako.com/ugc-rates/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/">annako</a>
+  <nav aria-label="Pages"><a href="/">Portfolio</a><a href="/ugc-portfolio/">Portfolio guide</a><a href="/template/">Free template</a></nav>
+</header>
+<main>
+  <p class="crumbs"><a href="/">Annako</a> / UGC rate calculator</p>
+  <span class="tag">[ free tool ] ★</span>
+  <h1>ugc rate <em class="hl">calculator</em></h1>
+  <p class="lede">Not sure what to charge a brand? Put in your price per video and the extras they want, and you get a total you can paste into your reply. It starts with my own rates as an example. Change any number to yours.</p>
+
+  <section class="sheet calc" aria-label="Calculator">
+    <div>
+      <div class="field">
+        <div class="row">
+          <div><label for="price">Price per video ($)</label><input id="price" type="number" min="0" step="5" value="200" inputmode="decimal"></div>
+          <div><label for="count">How many videos</label><input id="count" type="number" min="1" step="1" value="1" inputmode="numeric"></div>
+        </div>
+      </div>
+      <div class="field">
+        <label for="disc">Bundle discount (%)</label>
+        <input id="disc" type="number" min="0" max="90" step="any" value="0" inputmode="decimal">
+        <small>Mine: 3 videos for $500 instead of $600, about 17% off. Tap "Use my 3-video bundle" below to try it.</small>
+      </div>
+      <div class="field">
+        <span class="lab">Extras the brand asked for</span>
+        <label class="check"><input id="post" type="checkbox"> Post it on my own account (+$<span data-v="postFee">30</span> per video)</label>
+        <label class="check"><input id="ads" type="checkbox"> Paid ad usage, 30 days (+$<span data-v="adsFee">50</span> per video)</label>
+        <label class="check"><input id="rush" type="checkbox"> 48-hour rush (+$<span data-v="rushFee">30</span> for the order)</label>
+        <div class="row" style="margin-top:6px">
+          <div><label for="hooks">Extra hooks (total)</label><input id="hooks" type="number" min="0" step="1" value="0" inputmode="numeric"></div>
+          <div><label for="months">Ad usage months</label><input id="months" type="number" min="1" step="1" value="1" inputmode="numeric"></div>
+        </div>
+      </div>
+      <details>
+        <summary><b>Change the add-on prices</b></summary>
+        <div class="row" style="margin-top:10px">
+          <div><label for="postFee">Posting ($/video)</label><input id="postFee" type="number" min="0" step="5" value="30"></div>
+          <div><label for="adsFee">Ads ($/video/month)</label><input id="adsFee" type="number" min="0" step="5" value="50"></div>
+        </div>
+        <div class="row" style="margin-top:10px">
+          <div><label for="hookFee">Extra hook ($)</label><input id="hookFee" type="number" min="0" step="5" value="25"></div>
+          <div><label for="rushFee">Rush ($/order)</label><input id="rushFee" type="number" min="0" step="5" value="30"></div>
+        </div>
+      </details>
+      <button class="btn ghost" type="button" id="bundle">Use my 3-video bundle</button>
+      <button class="btn ghost" type="button" id="reset">Reset</button>
+    </div>
+    <div class="total" aria-live="polite">
+      <b>Your quote</b>
+      <div class="big" id="sum">$200</div>
+      <span id="per" class="note">$200 per video</span>
+      <ul id="lines"></ul>
+      <button class="btn" type="button" id="copy">Copy quote text</button>
+      <p class="note" id="copied" hidden>Copied. Paste it into your email.</p>
+    </div>
+  </section>
+
+  <h2>my real <em class="hl">rate card</em></h2>
+  <p>These are the prices on <a href="/">my portfolio</a>, in USD. They are starting points for beauty and K-beauty UGC (skincare routines, makeup, hair care, honest reviews).</p>
+  <div class="sheet wrap-table">
+    <table>
+      <thead><tr><th>Package</th><th>Price</th><th>What's included</th></tr></thead>
+      <tbody>
+        <tr><td>Single UGC video</td><td>$200</td><td>15 to 60 seconds, concept + script, raw footage, 1 round of edits</td></tr>
+        <tr><td>3-video bundle</td><td>$500</td><td>3 videos with different hooks or angles, raw footage, 2 rounds of edits</td></tr>
+        <tr><td>Posted on my TikTok</td><td>$200 per post</td><td>Posted to @dear_annako, product linked, raw footage</td></tr>
+        <tr><td>Gifted PR or custom</td><td>Let's talk</td><td>Product-for-content collabs, bundles, long-term deals</td></tr>
+      </tbody>
+    </table>
+    <h3>Add-ons</h3>
+    <table>
+      <tbody>
+        <tr><td>Paid ad usage, 30 days</td><td>+$50</td></tr>
+        <tr><td>Extra hook</td><td>+$25</td></tr>
+        <tr><td>48-hour rush</td><td>+$30</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>how to use <em class="hl">it</em></h2>
+  <ol>
+    <li><b>Start with your price for one video.</b> That is the video itself: idea, script, filming, editing.</li>
+    <li><b>Count what the brand really asked for.</b> Read the brief again. More videos, extra hooks, a deadline, ads?</li>
+    <li><b>Keep ad usage separate.</b> If the brand runs your video as a paid ad, that is extra, and it is priced by time (here, per 30 days). Making the video and letting them advertise with it are two different things.</li>
+    <li><b>Give a bundle a reason.</b> A small discount for 3 or more videos is a nice way to get a bigger order.</li>
+    <li><b>Copy the quote and send it.</b> The text lists every line so the brand sees what they are paying for.</li>
+  </ol>
+  <p class="note">This calculator only does the math. What you charge is your call, and it is fine to raise your prices as your portfolio grows.</p>
+
+  <h2>keep <em class="hl">going</em></h2>
+  <div class="next">
+    <a href="/ugc-portfolio/"><b>How to make a UGC portfolio</b>What to put on it so brands say yes.</a>
+    <a href="/template/"><b>Free portfolio template</b>Build your own site in the browser. No sign-up.</a>
+    <a href="/"><b>Hire me</b>Beauty and K-beauty UGC by @dear_annako.</a>
+  </div>
+</main>
+<footer>
+  Made by <a href="/">Annako</a> · <a href="https://www.tiktok.com/@dear_annako" rel="me">TikTok @dear_annako</a> · <a href="mailto:annako.diaries@gmail.com">annako.diaries@gmail.com</a>
+</footer>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var ids=['price','count','disc','hooks','months','postFee','adsFee','hookFee','rushFee'];
+  var boxes=['post','ads','rush'];
+  var defaults={};
+  ids.forEach(function(k){defaults[k]=$(k).value});
+  function n(id){var v=parseFloat($(id).value);return isFinite(v)&&v>0?v:0}
+  function money(v){return '$'+(Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})}
+  var lastText='';
+  function calc(){
+    var price=n('price'),count=Math.max(1,Math.round(n('count'))||1),disc=Math.min(90,n('disc'));
+    var hooks=Math.round(n('hooks')),months=Math.max(1,Math.round(n('months'))||1);
+    document.querySelectorAll('[data-v]').forEach(function(s){s.textContent=n(s.getAttribute('data-v'))});
+    var lines=[],videos=price*count,total=videos;
+    lines.push([count+' video'+(count>1?'s':'')+' × '+money(price),videos]);
+    if(disc>0){var d=-videos*disc/100;total+=d;lines.push(['Bundle discount '+(Math.round(disc*10)/10)+'%',d])}
+    if($('post').checked){var p=n('postFee')*count;total+=p;lines.push(['Posted on my account',p])}
+    if($('ads').checked){var a=n('adsFee')*count*months;total+=a;lines.push(['Paid ad usage, '+months*30+' days',a])}
+    if(hooks>0){var h=n('hookFee')*hooks;total+=h;lines.push([hooks+' extra hook'+(hooks>1?'s':''),h])}
+    if($('rush').checked){var r=n('rushFee');total+=r;lines.push(['48-hour rush',r])}
+    $('sum').textContent=money(total);
+    $('per').textContent=money(total/count)+' per video';
+    var ul=$('lines');ul.innerHTML='';
+    lines.forEach(function(l){var li=document.createElement('li');var a=document.createElement('span');a.textContent=l[0];var b=document.createElement('span');b.textContent=(l[1]<0?'−':'')+money(Math.abs(l[1]));li.appendChild(a);li.appendChild(b);ul.appendChild(li)});
+    lastText='Quote\n'+lines.map(function(l){return '- '+l[0]+': '+(l[1]<0?'-':'')+money(Math.abs(l[1]))}).join('\n')+'\nTotal: '+money(total);
+  }
+  document.querySelector('.calc').addEventListener('input',calc);
+  document.querySelector('.calc').addEventListener('change',calc);
+  $('bundle').addEventListener('click',function(){$('price').value=200;$('count').value=3;$('disc').value=(100-500/600*100).toFixed(4);calc()});
+  $('reset').addEventListener('click',function(){ids.forEach(function(k){$(k).value=defaults[k]});boxes.forEach(function(k){$(k).checked=false});$('copied').hidden=true;calc()});
+  $('copy').addEventListener('click',function(){
+    var done=function(){$('copied').hidden=false};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(lastText).then(done,function(){prompt('Copy your quote:',lastText)})}
+    else{prompt('Copy your quote:',lastText)}
+  });
+  calc();
+})();
+</script>
+</body>
+</html>

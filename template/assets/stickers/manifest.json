@@ -1,0 +1,538 @@
+[
+ {
+  "id": "star-polka-cream",
+  "label": "Cream polka dot fabric star",
+  "group": "star",
+  "file": "assets/stickers/star-polka-cream.webp",
+  "width": 420,
+  "height": 410
+ },
+ {
+  "id": "star-gingham-pink",
+  "label": "Pink gingham stitched star",
+  "group": "star",
+  "file": "assets/stickers/star-gingham-pink.webp",
+  "width": 420,
+  "height": 408
+ },
+ {
+  "id": "star-plaid-pink",
+  "label": "Pink plaid fabric star",
+  "group": "star",
+  "file": "assets/stickers/star-plaid-pink.webp",
+  "width": 420,
+  "height": 410
+ },
+ {
+  "id": "star-gingham-yellow",
+  "label": "Yellow gingham star with pink felt edge",
+  "group": "star",
+  "file": "assets/stickers/star-gingham-yellow.webp",
+  "width": 420,
+  "height": 420
+ },
+ {
+  "id": "star-gingham-blue",
+  "label": "Baby blue gingham stitched star",
+  "group": "star",
+  "file": "assets/stickers/star-gingham-blue.webp",
+  "width": 420,
+  "height": 420
+ },
+ {
+  "id": "star-polka-cherry",
+  "label": "Cherry red polka dot star",
+  "group": "star",
+  "file": "assets/stickers/star-polka-cherry.webp",
+  "width": 420,
+  "height": 410
+ },
+ {
+  "id": "heart-plaid-pink",
+  "label": "Pink plaid fabric heart",
+  "group": "star",
+  "file": "assets/stickers/heart-plaid-pink.webp",
+  "width": 420,
+  "height": 377
+ },
+ {
+  "id": "bow-gingham-pink",
+  "label": "Pink gingham bow",
+  "group": "bow",
+  "file": "assets/stickers/bow-gingham-pink.webp",
+  "width": 420,
+  "height": 379
+ },
+ {
+  "id": "bow-polka-cream",
+  "label": "Cream polka dot bow",
+  "group": "bow",
+  "file": "assets/stickers/bow-polka-cream.webp",
+  "width": 420,
+  "height": 373
+ },
+ {
+  "id": "bow-satin-cherry",
+  "label": "Cherry red satin bow",
+  "group": "bow",
+  "file": "assets/stickers/bow-satin-cherry.webp",
+  "width": 420,
+  "height": 376
+ },
+ {
+  "id": "bow-satin-cocoa",
+  "label": "Cocoa satin bow",
+  "group": "bow",
+  "file": "assets/stickers/bow-satin-cocoa.webp",
+  "width": 420,
+  "height": 382
+ },
+ {
+  "id": "bow-satin-pink",
+  "label": "Pink satin bow",
+  "group": "bow",
+  "file": "assets/stickers/bow-satin-pink.webp",
+  "width": 420,
+  "height": 384
+ },
+ {
+  "id": "bow-plaid-cocoa",
+  "label": "Cocoa and pink plaid bow",
+  "group": "bow",
+  "file": "assets/stickers/bow-plaid-cocoa.webp",
+  "width": 420,
+  "height": 380
+ },
+ {
+  "id": "bow-satin-blue",
+  "label": "Baby blue satin bow",
+  "group": "bow",
+  "file": "assets/stickers/bow-satin-blue.webp",
+  "width": 420,
+  "height": 390
+ },
+ {
+  "id": "bow-gingham-cherry",
+  "label": "Cherry red gingham bow",
+  "group": "bow",
+  "file": "assets/stickers/bow-gingham-cherry.webp",
+  "width": 420,
+  "height": 388
+ },
+ {
+  "id": "bow-grosgrain-cream",
+  "label": "Cream grosgrain bow",
+  "group": "bow",
+  "file": "assets/stickers/bow-grosgrain-cream.webp",
+  "width": 420,
+  "height": 387
+ },
+ {
+  "id": "flower-lily-pink",
+  "label": "Pink stargazer lily",
+  "group": "flower",
+  "file": "assets/stickers/flower-lily-pink.webp",
+  "width": 420,
+  "height": 408
+ },
+ {
+  "id": "flower-lily-blush",
+  "label": "Blush lily",
+  "group": "flower",
+  "file": "assets/stickers/flower-lily-blush.webp",
+  "width": 404,
+  "height": 420
+ },
+ {
+  "id": "flower-cherry-blossom",
+  "label": "Cherry blossom",
+  "group": "flower",
+  "file": "assets/stickers/flower-cherry-blossom.webp",
+  "width": 420,
+  "height": 399
+ },
+ {
+  "id": "flower-plumeria-yellow",
+  "label": "Yellow plumeria",
+  "group": "flower",
+  "file": "assets/stickers/flower-plumeria-yellow.webp",
+  "width": 420,
+  "height": 395
+ },
+ {
+  "id": "flower-plumeria-white",
+  "label": "White plumeria",
+  "group": "flower",
+  "file": "assets/stickers/flower-plumeria-white.webp",
+  "width": 420,
+  "height": 400
+ },
+ {
+  "id": "flower-hibiscus-pink",
+  "label": "Pink hibiscus",
+  "group": "flower",
+  "file": "assets/stickers/flower-hibiscus-pink.webp",
+  "width": 413,
+  "height": 420
+ },
+ {
+  "id": "flower-hibiscus-cherry",
+  "label": "Cherry red hibiscus",
+  "group": "flower",
+  "file": "assets/stickers/flower-hibiscus-cherry.webp",
+  "width": 420,
+  "height": 407
+ },
+ {
+  "id": "flower-daisy",
+  "label": "White daisy",
+  "group": "flower",
+  "file": "assets/stickers/flower-daisy.webp",
+  "width": 420,
+  "height": 418
+ },
+ {
+  "id": "flower-daylily-pink",
+  "label": "Ruffled pink daylily",
+  "group": "flower",
+  "file": "assets/stickers/flower-daylily-pink.webp",
+  "width": 420,
+  "height": 390
+ },
+ {
+  "id": "button-star-yellow",
+  "label": "Yellow star button",
+  "group": "button",
+  "file": "assets/stickers/button-star-yellow.webp",
+  "width": 420,
+  "height": 411
+ },
+ {
+  "id": "button-heart-pink",
+  "label": "Pink heart button",
+  "group": "button",
+  "file": "assets/stickers/button-heart-pink.webp",
+  "width": 420,
+  "height": 387
+ },
+ {
+  "id": "seal-bow-pink",
+  "label": "Pink bow wax seal",
+  "group": "seal",
+  "file": "assets/stickers/seal-bow-pink.webp",
+  "width": 420,
+  "height": 418
+ },
+ {
+  "id": "seal-bow-blue",
+  "label": "Baby blue bow wax seal",
+  "group": "seal",
+  "file": "assets/stickers/seal-bow-blue.webp",
+  "width": 417,
+  "height": 420
+ },
+ {
+  "id": "seal-heart-cream",
+  "label": "Cream heart wax seal",
+  "group": "seal",
+  "file": "assets/stickers/seal-heart-cream.webp",
+  "width": 419,
+  "height": 420
+ },
+ {
+  "id": "seal-star-gold",
+  "label": "Gold star wax seal",
+  "group": "seal",
+  "file": "assets/stickers/seal-star-gold.webp",
+  "width": 408,
+  "height": 420
+ },
+ {
+  "id": "seal-leaf-sage",
+  "label": "Sage leaf wax seal",
+  "group": "seal",
+  "file": "assets/stickers/seal-leaf-sage.webp",
+  "width": 409,
+  "height": 420
+ },
+ {
+  "id": "seal-flower-mauve",
+  "label": "Mauve flower wax seal",
+  "group": "seal",
+  "file": "assets/stickers/seal-flower-mauve.webp",
+  "width": 408,
+  "height": 420
+ },
+ {
+  "id": "seal-strawberry-pink",
+  "label": "Pink strawberry wax seal",
+  "group": "seal",
+  "file": "assets/stickers/seal-strawberry-pink.webp",
+  "width": 410,
+  "height": 420
+ },
+ {
+  "id": "seal-heart-lilac",
+  "label": "Lilac heart wax seal",
+  "group": "seal",
+  "file": "assets/stickers/seal-heart-lilac.webp",
+  "width": 409,
+  "height": 420
+ },
+ {
+  "id": "seal-heartshape-pink",
+  "label": "Pink heart-shaped wax seal",
+  "group": "seal",
+  "file": "assets/stickers/seal-heartshape-pink.webp",
+  "width": 420,
+  "height": 396
+ },
+ {
+  "id": "folder-polka",
+  "label": "Pink polka dot folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-polka.webp",
+  "width": 420,
+  "height": 351
+ },
+ {
+  "id": "folder-lace",
+  "label": "Pink lace folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-lace.webp",
+  "width": 420,
+  "height": 351
+ },
+ {
+  "id": "folder-plaid",
+  "label": "Pink plaid folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-plaid.webp",
+  "width": 420,
+  "height": 348
+ },
+ {
+  "id": "folder-fawn",
+  "label": "Fawn spots folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-fawn.webp",
+  "width": 420,
+  "height": 356
+ },
+ {
+  "id": "folder-blush",
+  "label": "Plain blush folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-blush.webp",
+  "width": 420,
+  "height": 356
+ },
+ {
+  "id": "folder-blue",
+  "label": "Baby blue folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-blue.webp",
+  "width": 420,
+  "height": 356
+ },
+ {
+  "id": "folder-quilted",
+  "label": "Pink quilted folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-quilted.webp",
+  "width": 420,
+  "height": 358
+ },
+ {
+  "id": "folder-gingham",
+  "label": "Pink gingham folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-gingham.webp",
+  "width": 420,
+  "height": 357
+ },
+ {
+  "id": "folder-croc",
+  "label": "Mauve croc folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-croc.webp",
+  "width": 420,
+  "height": 357
+ },
+ {
+  "id": "folder-cherry",
+  "label": "Cherry red folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-cherry.webp",
+  "width": 420,
+  "height": 356
+ },
+ {
+  "id": "folder-orange",
+  "label": "Tomato orange folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-orange.webp",
+  "width": 420,
+  "height": 356
+ },
+ {
+  "id": "folder-yellow",
+  "label": "Butter yellow folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-yellow.webp",
+  "width": 420,
+  "height": 356
+ },
+ {
+  "id": "folder-sage",
+  "label": "Sage green folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-sage.webp",
+  "width": 420,
+  "height": 356
+ },
+ {
+  "id": "folder-mint",
+  "label": "Mint folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-mint.webp",
+  "width": 420,
+  "height": 356
+ },
+ {
+  "id": "folder-lilac",
+  "label": "Lilac folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-lilac.webp",
+  "width": 420,
+  "height": 356
+ },
+ {
+  "id": "folder-cocoa",
+  "label": "Cocoa brown folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-cocoa.webp",
+  "width": 420,
+  "height": 356
+ },
+ {
+  "id": "folder-cream",
+  "label": "Cream folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-cream.webp",
+  "width": 420,
+  "height": 356
+ },
+ {
+  "id": "folder-black",
+  "label": "Black folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-black.webp",
+  "width": 420,
+  "height": 356
+ },
+ {
+  "id": "folder-gingham-red",
+  "label": "Red gingham folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-gingham-red.webp",
+  "width": 420,
+  "height": 357
+ },
+ {
+  "id": "folder-gingham-yellow",
+  "label": "Yellow gingham folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-gingham-yellow.webp",
+  "width": 420,
+  "height": 357
+ },
+ {
+  "id": "folder-polka-blue",
+  "label": "Blue polka dot folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-polka-blue.webp",
+  "width": 420,
+  "height": 351
+ },
+ {
+  "id": "folder-plaid-green",
+  "label": "Green plaid folder",
+  "group": "folder",
+  "file": "assets/stickers/folder-plaid-green.webp",
+  "width": 420,
+  "height": 348
+ },
+ {
+  "id": "charm-binder-clip",
+  "label": "Pink binder clip",
+  "group": "charm",
+  "file": "assets/stickers/charm-binder-clip.webp",
+  "width": 310,
+  "height": 420
+ },
+ {
+  "id": "charm-safety-pin-heart",
+  "label": "Gold safety pin with heart charm",
+  "group": "charm",
+  "file": "assets/stickers/charm-safety-pin-heart.webp",
+  "width": 420,
+  "height": 268
+ },
+ {
+  "id": "charm-safety-pin-star",
+  "label": "Silver safety pin with pearl and star",
+  "group": "charm",
+  "file": "assets/stickers/charm-safety-pin-star.webp",
+  "width": 420,
+  "height": 282
+ },
+ {
+  "id": "charm-pearl-string",
+  "label": "Pearl string",
+  "group": "charm",
+  "file": "assets/stickers/charm-pearl-string.webp",
+  "width": 420,
+  "height": 176
+ },
+ {
+  "id": "charm-key",
+  "label": "Gold heart key",
+  "group": "charm",
+  "file": "assets/stickers/charm-key.webp",
+  "width": 171,
+  "height": 420
+ },
+ {
+  "id": "charm-heart-locket",
+  "label": "Silver heart locket",
+  "group": "charm",
+  "file": "assets/stickers/charm-heart-locket.webp",
+  "width": 326,
+  "height": 420
+ },
+ {
+  "id": "charm-heart-paperclip",
+  "label": "Pink heart paper clip",
+  "group": "charm",
+  "file": "assets/stickers/charm-heart-paperclip.webp",
+  "width": 365,
+  "height": 343
+ },
+ {
+  "id": "charm-clover",
+  "label": "Gold clover charm",
+  "group": "charm",
+  "file": "assets/stickers/charm-clover.webp",
+  "width": 172,
+  "height": 420
+ },
+ {
+  "id": "charm-cherries",
+  "label": "Cherry charm",
+  "group": "charm",
+  "file": "assets/stickers/charm-cherries.webp",
+  "width": 384,
+  "height": 414
+ }
+]

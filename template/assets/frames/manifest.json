@@ -1,0 +1,530 @@
+[
+ {
+  "id": "cam-silver-bow",
+  "label": "Silver camera with pink bow",
+  "group": "camera",
+  "file": "assets/frames/cam-silver-bow.webp",
+  "width": 963,
+  "height": 588,
+  "window": {
+   "x": 0.1941,
+   "y": 0.3044,
+   "w": 0.4986,
+   "h": 0.58
+  },
+  "shape": "rect",
+  "radius": 0.0217
+ },
+ {
+  "id": "cam-sage-clover",
+  "label": "Sage camera with clover charm",
+  "group": "camera",
+  "file": "assets/frames/cam-sage-clover.webp",
+  "width": 983,
+  "height": 578,
+  "window": {
+   "x": 0.1302,
+   "y": 0.2733,
+   "w": 0.4283,
+   "h": 0.5745
+  },
+  "shape": "rect",
+  "radius": 0.0284
+ },
+ {
+  "id": "cam-pink-star",
+  "label": "Pink camera with star",
+  "group": "camera",
+  "file": "assets/frames/cam-pink-star.webp",
+  "width": 940,
+  "height": 578,
+  "window": {
+   "x": 0.2468,
+   "y": 0.2076,
+   "w": 0.4926,
+   "h": 0.6194
+  },
+  "shape": "rect",
+  "radius": 0.0059
+ },
+ {
+  "id": "cam-cherry-bow",
+  "label": "Cherry camera with velvet bow",
+  "group": "camera",
+  "file": "assets/frames/cam-cherry-bow.webp",
+  "width": 985,
+  "height": 599,
+  "window": {
+   "x": 0.206,
+   "y": 0.2537,
+   "w": 0.4722,
+   "h": 0.5944
+  },
+  "shape": "rect",
+  "radius": 0.0059
+ },
+ {
+  "id": "cam-cream-tulip",
+  "label": "Cream camera with tulips",
+  "group": "camera",
+  "file": "assets/frames/cam-cream-tulip.webp",
+  "width": 1004,
+  "height": 565,
+  "window": {
+   "x": 0.243,
+   "y": 0.2991,
+   "w": 0.4772,
+   "h": 0.5788
+  },
+  "shape": "rect",
+  "radius": 0.0325
+ },
+ {
+  "id": "cam-silver-star",
+  "label": "Silver camera with star charm",
+  "group": "camera",
+  "file": "assets/frames/cam-silver-star.webp",
+  "width": 938,
+  "height": 545,
+  "window": {
+   "x": 0.1087,
+   "y": 0.2733,
+   "w": 0.4585,
+   "h": 0.5928
+  },
+  "shape": "rect",
+  "radius": 0.0027
+ },
+ {
+  "id": "cam-cocoa-gingham",
+  "label": "Cocoa camera with gingham bow",
+  "group": "camera",
+  "file": "assets/frames/cam-cocoa-gingham.webp",
+  "width": 1008,
+  "height": 589,
+  "window": {
+   "x": 0.246,
+   "y": 0.2597,
+   "w": 0.4495,
+   "h": 0.5774
+  },
+  "shape": "rect",
+  "radius": 0.0026
+ },
+ {
+  "id": "cam-pink-blossom",
+  "label": "Pink camera with blossoms",
+  "group": "camera",
+  "file": "assets/frames/cam-pink-blossom.webp",
+  "width": 885,
+  "height": 596,
+  "window": {
+   "x": 0.1514,
+   "y": 0.26,
+   "w": 0.5413,
+   "h": 0.5958
+  },
+  "shape": "rect",
+  "radius": 0.0057
+ },
+ {
+  "id": "cam-silver-heart",
+  "label": "Silver camera with heart",
+  "group": "camera",
+  "file": "assets/frames/cam-silver-heart.webp",
+  "width": 956,
+  "height": 635,
+  "window": {
+   "x": 0.1652,
+   "y": 0.2472,
+   "w": 0.5524,
+   "h": 0.5796
+  },
+  "shape": "rect",
+  "radius": 0.0089
+ },
+ {
+  "id": "cam-sage-cherries",
+  "label": "Sage camera with cherries",
+  "group": "camera",
+  "file": "assets/frames/cam-sage-cherries.webp",
+  "width": 986,
+  "height": 596,
+  "window": {
+   "x": 0.1308,
+   "y": 0.2768,
+   "w": 0.4433,
+   "h": 0.5823
+  },
+  "shape": "rect",
+  "radius": 0.0209
+ },
+ {
+  "id": "cam-silver-dark-stars",
+  "label": "Silver camera with dark stars",
+  "group": "camera",
+  "file": "assets/frames/cam-silver-dark-stars.webp",
+  "width": 909,
+  "height": 663,
+  "window": {
+   "x": 0.4488,
+   "y": 0.2337,
+   "w": 0.4335,
+   "h": 0.4511
+  },
+  "shape": "rect",
+  "radius": 0.0693
+ },
+ {
+  "id": "cam-silver-lucky-star",
+  "label": "Silver camera with lucky star tag",
+  "group": "camera",
+  "file": "assets/frames/cam-silver-lucky-star.webp",
+  "width": 906,
+  "height": 592,
+  "window": {
+   "x": 0.128,
+   "y": 0.3412,
+   "w": 0.4394,
+   "h": 0.5136
+  },
+  "shape": "rect",
+  "radius": 0.0435
+ },
+ {
+  "id": "cam-pink-slim",
+  "label": "Slim pink camera",
+  "group": "camera",
+  "file": "assets/frames/cam-pink-slim.webp",
+  "width": 908,
+  "height": 581,
+  "window": {
+   "x": 0.1057,
+   "y": 0.1411,
+   "w": 0.5783,
+   "h": 0.6834
+  },
+  "shape": "rect",
+  "radius": 0.0123
+ },
+ {
+  "id": "cam-silver-two-stars",
+  "label": "Silver camera with two stars",
+  "group": "camera",
+  "file": "assets/frames/cam-silver-two-stars.webp",
+  "width": 907,
+  "height": 652,
+  "window": {
+   "x": 0.1113,
+   "y": 0.3466,
+   "w": 0.4389,
+   "h": 0.4556
+  },
+  "shape": "rect",
+  "radius": 0.0366
+ },
+ {
+  "id": "cam-pink-polka",
+  "label": "Pink polka dot camera",
+  "group": "camera",
+  "file": "assets/frames/cam-pink-polka.webp",
+  "width": 907,
+  "height": 601,
+  "window": {
+   "x": 0.0859,
+   "y": 0.3261,
+   "w": 0.4544,
+   "h": 0.5242
+  },
+  "shape": "rect",
+  "radius": 0.0028
+ },
+ {
+  "id": "cam-silver-stars",
+  "label": "Silver camera with stars and lily",
+  "group": "camera",
+  "file": "assets/frames/cam-silver-stars.webp",
+  "width": 908,
+  "height": 674,
+  "window": {
+   "x": 0.0583,
+   "y": 0.3531,
+   "w": 0.488,
+   "h": 0.4719
+  },
+  "shape": "rect",
+  "radius": 0.0352
+ },
+ {
+  "id": "cam-silver-love",
+  "label": "Silver camera with love stickers",
+  "group": "camera",
+  "file": "assets/frames/cam-silver-love.webp",
+  "width": 906,
+  "height": 600,
+  "window": {
+   "x": 0.0772,
+   "y": 0.3066,
+   "w": 0.4769,
+   "h": 0.5418
+  },
+  "shape": "rect",
+  "radius": 0.0601
+ },
+ {
+  "id": "cam-blue-polka",
+  "label": "Blue polka dot camera",
+  "group": "camera",
+  "file": "assets/frames/cam-blue-polka.webp",
+  "width": 907,
+  "height": 604,
+  "window": {
+   "x": 0.0793,
+   "y": 0.3261,
+   "w": 0.4654,
+   "h": 0.5266
+  },
+  "shape": "rect",
+  "radius": 0.0
+ },
+ {
+  "id": "cam-pink-love",
+  "label": "Pink camera with love stickers",
+  "group": "camera",
+  "file": "assets/frames/cam-pink-love.webp",
+  "width": 885,
+  "height": 612,
+  "window": {
+   "x": 0.1005,
+   "y": 0.2173,
+   "w": 0.573,
+   "h": 0.6144
+  },
+  "shape": "rect",
+  "radius": 0.0085
+ },
+ {
+  "id": "cam-black",
+  "label": "Black camera",
+  "group": "camera",
+  "file": "assets/frames/cam-black.webp",
+  "width": 907,
+  "height": 555,
+  "window": {
+   "x": 0.0793,
+   "y": 0.2126,
+   "w": 0.5448,
+   "h": 0.6757
+  },
+  "shape": "rect",
+  "radius": 0.0023
+ },
+ {
+  "id": "cam-mauve",
+  "label": "Mauve camera",
+  "group": "camera",
+  "file": "assets/frames/cam-mauve.webp",
+  "width": 887,
+  "height": 592,
+  "window": {
+   "x": 0.0777,
+   "y": 0.3158,
+   "w": 0.4736,
+   "h": 0.5373
+  },
+  "shape": "rect",
+  "radius": 0.0162
+ },
+ {
+  "id": "cam-sage-plain",
+  "label": "Sage camera",
+  "group": "camera",
+  "file": "assets/frames/cam-sage-plain.webp",
+  "width": 907,
+  "height": 618,
+  "window": {
+   "x": 0.0573,
+   "y": 0.2783,
+   "w": 0.5061,
+   "h": 0.5664
+  },
+  "shape": "rect",
+  "radius": 0.0437
+ },
+ {
+  "id": "cam-pink-classic",
+  "label": "Pink camera with dark bezel",
+  "group": "camera",
+  "file": "assets/frames/cam-pink-classic.webp",
+  "width": 849,
+  "height": 565,
+  "window": {
+   "x": 0.0918,
+   "y": 0.2265,
+   "w": 0.5749,
+   "h": 0.6426
+  },
+  "shape": "rect",
+  "radius": 0.0024
+ },
+ {
+  "id": "cam-silver-charms",
+  "label": "Silver camera with charms",
+  "group": "camera",
+  "file": "assets/frames/cam-silver-charms.webp",
+  "width": 908,
+  "height": 472,
+  "window": {
+   "x": 0.1993,
+   "y": 0.144,
+   "w": 0.5265,
+   "h": 0.7649
+  },
+  "shape": "rect",
+  "radius": 0.0593
+ },
+ {
+  "id": "cam-silver-square",
+  "label": "Silver square camera",
+  "group": "camera",
+  "file": "assets/frames/cam-silver-square.webp",
+  "width": 754,
+  "height": 751,
+  "window": {
+   "x": 0.1206,
+   "y": 0.2077,
+   "w": 0.5107,
+   "h": 0.6858
+  },
+  "shape": "rect",
+  "radius": 0.0755
+ },
+ {
+  "id": "tv-red-retro",
+  "label": "Red retro TV",
+  "group": "device",
+  "file": "assets/frames/tv-red-retro.webp",
+  "width": 909,
+  "height": 630,
+  "window": {
+   "x": 0.0979,
+   "y": 0.0904,
+   "w": 0.6469,
+   "h": 0.7208
+  },
+  "shape": "rect",
+  "radius": 0.1055
+ },
+ {
+  "id": "pet-clear",
+  "label": "Clear virtual pet",
+  "group": "device",
+  "file": "assets/frames/pet-clear.webp",
+  "width": 554,
+  "height": 658,
+  "window": {
+   "x": 0.2617,
+   "y": 0.2826,
+   "w": 0.4766,
+   "h": 0.4135
+  },
+  "shape": "rect",
+  "radius": 0.121
+ },
+ {
+  "id": "phone-jewel",
+  "label": "Jewelled toy phone",
+  "group": "device",
+  "file": "assets/frames/phone-jewel.webp",
+  "width": 513,
+  "height": 819,
+  "window": {
+   "x": 0.1968,
+   "y": 0.2356,
+   "w": 0.5576,
+   "h": 0.4665
+  },
+  "shape": "rect",
+  "radius": 0.0893
+ },
+ {
+  "id": "phone-pink-keys",
+  "label": "Pink keyboard phone",
+  "group": "device",
+  "file": "assets/frames/phone-pink-keys.webp",
+  "width": 456,
+  "height": 805,
+  "window": {
+   "x": 0.1271,
+   "y": 0.1478,
+   "w": 0.7501,
+   "h": 0.3318
+  },
+  "shape": "rect",
+  "radius": 0.037
+ },
+ {
+  "id": "player-pink",
+  "label": "Pink music player",
+  "group": "device",
+  "file": "assets/frames/player-pink.webp",
+  "width": 402,
+  "height": 819,
+  "window": {
+   "x": 0.1467,
+   "y": 0.072,
+   "w": 0.7066,
+   "h": 0.4494
+  },
+  "shape": "rect",
+  "radius": 0.0
+ },
+ {
+  "id": "console-mauve",
+  "label": "Mauve handheld console",
+  "group": "device",
+  "file": "assets/frames/console-mauve.webp",
+  "width": 893,
+  "height": 403,
+  "window": {
+   "x": 0.2183,
+   "y": 0.1464,
+   "w": 0.5645,
+   "h": 0.7048
+  },
+  "shape": "rect",
+  "radius": 0.0023
+ },
+ {
+  "id": "console-pink",
+  "label": "Pink handheld console",
+  "group": "device",
+  "file": "assets/frames/console-pink.webp",
+  "width": 896,
+  "height": 407,
+  "window": {
+   "x": 0.2087,
+   "y": 0.1326,
+   "w": 0.5793,
+   "h": 0.7446
+  },
+  "shape": "rect",
+  "radius": 0.0125
+ },
+ {
+  "id": "laptop-pink",
+  "label": "Pink laptop",
+  "group": "device",
+  "file": "assets/frames/laptop-pink.webp",
+  "width": 907,
+  "height": 697,
+  "window": {
+   "x": 0.0981,
+   "y": 0.0573,
+   "w": 0.8016,
+   "h": 0.6042
+  },
+  "shape": "rect",
+  "radius": 0.0085
+ }
+]

@@ -1,0 +1,303 @@
+{
+ "note": "Provenance for every image in assets/frames. NONE of these images has a verified licence. All of them were cut out of four picture sheets supplied by the site owner, which she found on Pinterest; the original authors are unknown and no permission or licence has been confirmed. They are included at the owner's explicit request and on her responsibility (decision of 2026-11-16, passed to the image-processing step by the session coordinator). They must not be described as public domain, CC0 or licence-free. Most pictures show real commercial devices: maker and model names and logos were retouched out where present, but the product designs themselves are unchanged and remain those of their makers. Items carrying cartoon characters, and one item carrying what appears to be the sheet maker's hand-written caption, were left out rather than retouched. The earlier museum (CC0) ornate frames and public-domain camera photographs were removed from this folder on 2026-11-16 at the owner's request.",
+ "checked": "2026-11-16",
+ "files": [
+  {
+   "file": "assets/frames/cam-silver-bow.webp",
+   "id": "cam-silver-bow",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-38-cameras.webp (sheet of ten decorated camera backs)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.5x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (the marks on this sheet are not legible words)."
+  },
+  {
+   "file": "assets/frames/cam-sage-clover.webp",
+   "id": "cam-sage-clover",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-38-cameras.webp (sheet of ten decorated camera backs)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.5x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (the marks on this sheet are not legible words)."
+  },
+  {
+   "file": "assets/frames/cam-pink-star.webp",
+   "id": "cam-pink-star",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-38-cameras.webp (sheet of ten decorated camera backs)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.5x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (the marks on this sheet are not legible words)."
+  },
+  {
+   "file": "assets/frames/cam-cherry-bow.webp",
+   "id": "cam-cherry-bow",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-38-cameras.webp (sheet of ten decorated camera backs)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.5x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (the marks on this sheet are not legible words)."
+  },
+  {
+   "file": "assets/frames/cam-cream-tulip.webp",
+   "id": "cam-cream-tulip",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-38-cameras.webp (sheet of ten decorated camera backs)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.5x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (the marks on this sheet are not legible words)."
+  },
+  {
+   "file": "assets/frames/cam-silver-star.webp",
+   "id": "cam-silver-star",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-38-cameras.webp (sheet of ten decorated camera backs)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.5x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (the marks on this sheet are not legible words)."
+  },
+  {
+   "file": "assets/frames/cam-cocoa-gingham.webp",
+   "id": "cam-cocoa-gingham",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-38-cameras.webp (sheet of ten decorated camera backs)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.5x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (the marks on this sheet are not legible words)."
+  },
+  {
+   "file": "assets/frames/cam-pink-blossom.webp",
+   "id": "cam-pink-blossom",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-38-cameras.webp (sheet of ten decorated camera backs)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.5x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (the marks on this sheet are not legible words)."
+  },
+  {
+   "file": "assets/frames/cam-silver-heart.webp",
+   "id": "cam-silver-heart",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-38-cameras.webp (sheet of ten decorated camera backs)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.5x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (the marks on this sheet are not legible words)."
+  },
+  {
+   "file": "assets/frames/cam-sage-cherries.webp",
+   "id": "cam-sage-cherries",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-38-cameras.webp (sheet of ten decorated camera backs)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.5x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (the marks on this sheet are not legible words)."
+  },
+  {
+   "file": "assets/frames/cam-silver-dark-stars.webp",
+   "id": "cam-silver-dark-stars",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-40-devices.jpg (sheet of ten cameras)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. Retouched: maker name removed."
+  },
+  {
+   "file": "assets/frames/cam-silver-lucky-star.webp",
+   "id": "cam-silver-lucky-star",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-40-devices.jpg (sheet of ten cameras)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. Retouched: maker name removed."
+  },
+  {
+   "file": "assets/frames/cam-pink-slim.webp",
+   "id": "cam-pink-slim",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-40-devices.jpg (sheet of ten cameras)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (no maker name visible on this item)."
+  },
+  {
+   "file": "assets/frames/cam-silver-two-stars.webp",
+   "id": "cam-silver-two-stars",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-40-devices.jpg (sheet of ten cameras)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. Retouched: maker name removed."
+  },
+  {
+   "file": "assets/frames/cam-pink-polka.webp",
+   "id": "cam-pink-polka",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-41-devices.jpg (sheet of nine cameras and a retro TV)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. Retouched: maker name removed."
+  },
+  {
+   "file": "assets/frames/cam-silver-stars.webp",
+   "id": "cam-silver-stars",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-41-devices.jpg (sheet of nine cameras and a retro TV)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. Retouched: maker name removed."
+  },
+  {
+   "file": "assets/frames/cam-silver-love.webp",
+   "id": "cam-silver-love",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-41-devices.jpg (sheet of nine cameras and a retro TV)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. Retouched: maker name removed."
+  },
+  {
+   "file": "assets/frames/cam-blue-polka.webp",
+   "id": "cam-blue-polka",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-41-devices.jpg (sheet of nine cameras and a retro TV)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. Retouched: maker name removed."
+  },
+  {
+   "file": "assets/frames/cam-pink-love.webp",
+   "id": "cam-pink-love",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-41-devices.jpg (sheet of nine cameras and a retro TV)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. Retouched: maker name and model/series lettering removed."
+  },
+  {
+   "file": "assets/frames/cam-black.webp",
+   "id": "cam-black",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-41-devices.jpg (sheet of nine cameras and a retro TV)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. Retouched: maker name and lens lettering removed."
+  },
+  {
+   "file": "assets/frames/cam-mauve.webp",
+   "id": "cam-mauve",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-41-devices.jpg (sheet of nine cameras and a retro TV)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. Retouched: maker name removed."
+  },
+  {
+   "file": "assets/frames/cam-sage-plain.webp",
+   "id": "cam-sage-plain",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-41-devices.jpg (sheet of nine cameras and a retro TV)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. Retouched: maker name removed."
+  },
+  {
+   "file": "assets/frames/cam-pink-classic.webp",
+   "id": "cam-pink-classic",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-42-devices.jpg (sheet of virtual pets, cameras, phones, a music player, consoles and a laptop)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. Retouched: maker name and model/series lettering removed."
+  },
+  {
+   "file": "assets/frames/cam-silver-charms.webp",
+   "id": "cam-silver-charms",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-42-devices.jpg (sheet of virtual pets, cameras, phones, a music player, consoles and a laptop)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. Retouched: maker name and faint top lettering removed."
+  },
+  {
+   "file": "assets/frames/cam-silver-square.webp",
+   "id": "cam-silver-square",
+   "group": "camera",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-42-devices.jpg (sheet of virtual pets, cameras, phones, a music player, consoles and a laptop)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (no maker name visible on this item)."
+  },
+  {
+   "file": "assets/frames/tv-red-retro.webp",
+   "id": "tv-red-retro",
+   "group": "device",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-41-devices.jpg (sheet of nine cameras and a retro TV)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (no maker name visible on this item)."
+  },
+  {
+   "file": "assets/frames/pet-clear.webp",
+   "id": "pet-clear",
+   "group": "device",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-42-devices.jpg (sheet of virtual pets, cameras, phones, a music player, consoles and a laptop)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. Retouched: lettering inside the heart gem removed."
+  },
+  {
+   "file": "assets/frames/phone-jewel.webp",
+   "id": "phone-jewel",
+   "group": "device",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-42-devices.jpg (sheet of virtual pets, cameras, phones, a music player, consoles and a laptop)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (no maker name visible on this item)."
+  },
+  {
+   "file": "assets/frames/phone-pink-keys.webp",
+   "id": "phone-pink-keys",
+   "group": "device",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-42-devices.jpg (sheet of virtual pets, cameras, phones, a music player, consoles and a laptop)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (no maker name visible on this item)."
+  },
+  {
+   "file": "assets/frames/player-pink.webp",
+   "id": "player-pink",
+   "group": "device",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-42-devices.jpg (sheet of virtual pets, cameras, phones, a music player, consoles and a laptop)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (no maker name visible on this item)."
+  },
+  {
+   "file": "assets/frames/console-mauve.webp",
+   "id": "console-mauve",
+   "group": "device",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-42-devices.jpg (sheet of virtual pets, cameras, phones, a music player, consoles and a laptop)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (no maker name visible on this item)."
+  },
+  {
+   "file": "assets/frames/console-pink.webp",
+   "id": "console-pink",
+   "group": "device",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-42-devices.jpg (sheet of virtual pets, cameras, phones, a music player, consoles and a laptop)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. No lettering retouched (no maker name visible on this item)."
+  },
+  {
+   "file": "assets/frames/laptop-pink.webp",
+   "id": "laptop-pink",
+   "group": "device",
+   "source": "image supplied by the site owner (found on Pinterest), original author unknown",
+   "source_file": ".claude/inspo/template/ref-42-devices.jpg (sheet of virtual pets, cameras, phones, a music player, consoles and a laptop)",
+   "licence": "not verified; included at the owner's explicit request and responsibility, 2026-11-16",
+   "changes": "Cut out of the supplied sheet; an even thin white die-cut outline added around the artwork; the screen area made transparent (edge straightened / smoothed along the real bezel); enlarged about 2.4 to 3x with Lanczos resampling and a light unsharp mask (no detail invented); saved as WebP. Retouched: maker logo under the screen and small lettering on the palm rest removed."
+  }
+ ]
+}
