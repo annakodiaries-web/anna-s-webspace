@@ -31,10 +31,10 @@ Rates are a starting point. Bundles and gifted collabs are always open to chat.
 Derma Factory, Beauty of Joseon, ISNTREE, JOOCYEE, CaraSeoul, ILSO, AXIS-Y, Dr.Althea, Heveblue, CLIO, APLB, Seapuri, Baerry, KUMIHO, SOONDING x YesStyle, KSECRET, Goodal, MDP+, TOSOWOONG, AMZGIRL, MEDIHEAL x BAZZAAL, P.CALM, hetras, Wonder Bath, SKIN1004, Arencia, bibigo, Torriden, peripera, Healing Bird
 
 ## Videos
+- [Day 2 hair to red carpet with Healing Bird no-wash spray](https://www.tiktok.com/@dear_annako/video/7717769518944210190) (Healing Bird)
 - [Glow cushion for dry winter skin with CLIO Mesh Cushion](https://www.tiktok.com/@dear_annako/video/7704431318171487502) (CLIO)
 - [K-pop idol glossy lips + the wipe test with peripera](https://www.tiktok.com/@dear_annako/video/7718219649174801695) (peripera)
 - [Soft blurry lips with 3 peripera Ink The Velvet tints](https://www.tiktok.com/@dear_annako/video/7718210688426052895) (peripera)
-- [Day 2 hair to red carpet with Healing Bird no-wash spray](https://www.tiktok.com/@dear_annako/video/7717769518944210190) (Healing Bird)
 - [Zendaya's red carpet hair routine with Healing Bird](https://www.tiktok.com/@dear_annako/video/7717347842242727181) (Healing Bird)
 - [Final touch after makeup: hetras Bombshell body mist](https://www.tiktok.com/@dear_annako/video/7715876136298892557) (hetras)
 - [Finals week under-eye patches with Wonder Bath](https://www.tiktok.com/@dear_annako/video/7715147230751100174) (Wonder Bath)
