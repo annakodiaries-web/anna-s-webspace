@@ -28,10 +28,15 @@ Page: https://dearannako.com/
 Rates are a starting point. Bundles and gifted collabs are always open to chat.
 
 ## Brands worked with
-Derma Factory, Beauty of Joseon, ISNTREE, JOOCYEE, CaraSeoul, ILSO, AXIS-Y, Dr.Althea, Heveblue, CLIO, APLB, Seapuri, Baerry, KUMIHO, SOONDING x YesStyle, KSECRET, Goodal, MDP+, TOSOWOONG, AMZGIRL, MEDIHEAL x BAZZAAL, P.CALM, hetras, Wonder Bath, SKIN1004, Arencia, bibigo, Torriden
+Derma Factory, Beauty of Joseon, ISNTREE, JOOCYEE, CaraSeoul, ILSO, AXIS-Y, Dr.Althea, Heveblue, CLIO, APLB, Seapuri, Baerry, KUMIHO, SOONDING x YesStyle, KSECRET, Goodal, MDP+, TOSOWOONG, AMZGIRL, MEDIHEAL x BAZZAAL, P.CALM, hetras, Wonder Bath, SKIN1004, Arencia, bibigo, Torriden, peripera, Healing Bird
 
 ## Videos
 - [Glow cushion for dry winter skin with CLIO Mesh Cushion](https://www.tiktok.com/@dear_annako/video/7704431318171487502) (CLIO)
+- [K-pop idol glossy lips + the wipe test with peripera](https://www.tiktok.com/@dear_annako/video/7718219649174801695) (peripera)
+- [Soft blurry lips with 3 peripera Ink The Velvet tints](https://www.tiktok.com/@dear_annako/video/7718210688426052895) (peripera)
+- [Frizzy hair? Turn it upside down with Healing Bird](https://www.tiktok.com/@dear_annako/video/7717913189287038221) (Healing Bird)
+- [Day 2 hair to red carpet with Healing Bird no-wash spray](https://www.tiktok.com/@dear_annako/video/7717769518944210190) (Healing Bird)
+- [Zendaya's red carpet hair routine with Healing Bird](https://www.tiktok.com/@dear_annako/video/7717347842242727181) (Healing Bird)
 - [Final touch after makeup: hetras Bombshell body mist](https://www.tiktok.com/@dear_annako/video/7715876136298892557) (hetras)
 - [Finals week under-eye patches with Wonder Bath](https://www.tiktok.com/@dear_annako/video/7715147230751100174) (Wonder Bath)
 - [Why I use 2 serums on 1 face: KSECRET SEOUL 1988](https://www.tiktok.com/@dear_annako/video/7714170443069951245) (KSECRET)
@@ -41,6 +46,7 @@ Derma Factory, Beauty of Joseon, ISNTREE, JOOCYEE, CaraSeoul, ILSO, AXIS-Y, Dr.A
 - [Spot-soothing step for breakouts with Arencia Eraser Shot](https://www.tiktok.com/@dear_annako/video/7713721502805413151) (Arencia)
 - [Wait, that's eyeliner? CLIO Crystal Glam Tint](https://www.tiktok.com/@dear_annako/video/7713334123753917727) (CLIO)
 - [Chestnut burgundy Thanksgiving glam with CLIO](https://www.tiktok.com/@dear_annako/video/7712904783018986766) (CLIO)
+- [Sugar cookie makeup for thanksgiving dinner 🍪🦃 Inspo…](https://www.tiktok.com/@dear_annako/video/7712602710482177294) (CLIO)
 - [Dewy winter blush with CLIO Lip & Cheek Tap](https://www.tiktok.com/@dear_annako/video/7712280612312272142) (CLIO)
 - [Easy K-aegyosal look with CLIO Muse Master Palette](https://www.tiktok.com/@dear_annako/video/7711824214092696862) (CLIO)
 - [No-money Black Friday ep. 2: what to get with $70](https://www.tiktok.com/@dear_annako/video/7711176780429724958) (Baerry)
@@ -70,7 +76,6 @@ Derma Factory, Beauty of Joseon, ISNTREE, JOOCYEE, CaraSeoul, ILSO, AXIS-Y, Dr.A
 - [Zinc ampoule for excess sebum + tiny bumps](https://www.tiktok.com/@dear_annako/video/7701054528644287758) (Heveblue)
 - [Napped in my makeup, so: pore reset](https://www.tiktok.com/@dear_annako/video/7699501670790712590) (ILSO)
 - [No makeup day, just lashes + rested eyes](https://www.tiktok.com/@dear_annako/video/7699665204652657933) (Dr.Althea)
-- [Dull, tired skin? Get your glow back](https://www.tiktok.com/@dear_annako/video/7699585551824981262) (Dr.Althea)
 - [My favorite 30 sec of my night routine](https://www.tiktok.com/@dear_annako/video/7698920164498181390) (AXIS-Y)
 - [I put potatoes on my face for my pores? wait for the before & after](https://www.tiktok.com/@dear_annako/video/7698236667315899662) (ILSO)
 - [Take. care. of. your. undereyes](https://www.tiktok.com/@dear_annako/video/7697292198471027981) (AXIS-Y)
