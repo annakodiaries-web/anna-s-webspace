@@ -34,7 +34,6 @@ Derma Factory, Beauty of Joseon, ISNTREE, JOOCYEE, CaraSeoul, ILSO, AXIS-Y, Dr.A
 - [Glow cushion for dry winter skin with CLIO Mesh Cushion](https://www.tiktok.com/@dear_annako/video/7704431318171487502) (CLIO)
 - [K-pop idol glossy lips + the wipe test with peripera](https://www.tiktok.com/@dear_annako/video/7718219649174801695) (peripera)
 - [Soft blurry lips with 3 peripera Ink The Velvet tints](https://www.tiktok.com/@dear_annako/video/7718210688426052895) (peripera)
-- [Frizzy hair? Turn it upside down with Healing Bird](https://www.tiktok.com/@dear_annako/video/7717913189287038221) (Healing Bird)
 - [Day 2 hair to red carpet with Healing Bird no-wash spray](https://www.tiktok.com/@dear_annako/video/7717769518944210190) (Healing Bird)
 - [Zendaya's red carpet hair routine with Healing Bird](https://www.tiktok.com/@dear_annako/video/7717347842242727181) (Healing Bird)
 - [Final touch after makeup: hetras Bombshell body mist](https://www.tiktok.com/@dear_annako/video/7715876136298892557) (hetras)
